@@ -14,7 +14,7 @@ Responda às perguntas abaixo para mapear suas competências:
 - Quais atividades você faz com facilidade, enquanto outras pessoas têm dificuldade?  
 - Que tipo de conteúdo você consome com frequência? Isso pode indicar interesse e habilidade.  
 
-### Novas perguntas:
+### Perguntas:
 - Quais ferramentas ou softwares você domina?  
 - Que problemas você já resolveu que deixaram alguém impressionado?  
 - Se tivesse que ensinar algo agora, o que seria?  
@@ -35,7 +35,7 @@ Agora, analise cada habilidade listada e reflita:
 - Já vi alguém oferecendo isso como serviço?  
 - Existe algum nicho onde essa habilidade é valorizada?  
 
-### Novas perguntas:
+### Perguntas:
 - Essa habilidade pode ser feita online ou precisa ser presencial?  
 - Existe alguma forma de automatizar ou escalar essa habilidade?  
 - Qual é o nível de concorrência nesse mercado?  
@@ -62,8 +62,8 @@ A IA pode te ajudar a colocar sua ideia em prática:
 - "Organizar arquivos."  
 - "Criar cardápios para bares e restaurantes."  
 
-### Novas perguntas:
-- Qual seria o primeiro serviço simples que posso oferecer já amanhã?  
+### Perguntas:
+- Qual seria o primeiro serviço simples que posso oferecer?  
 - Como posso mostrar resultados rápidos para conquistar confiança dos clientes?  
 - Que tipo de conteúdo gratuito posso criar para atrair público?  
 - Existe algum parceiro ou negócio local que poderia me indicar clientes?  
